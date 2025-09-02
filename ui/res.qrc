@@ -1,0 +1,33 @@
+<RCC>
+  <qresource prefix="newPrefix">
+    <file>../assets/arrow left.png</file>
+    <file>../assets/arrow right.png</file>
+    <file>../assets/text_glow.png</file>
+    <file>../assets/bg.png</file>
+  </qresource>
+  <qresource prefix="EditStyle">
+    <file>../assets/editStyle/base.png</file>
+    <file>../assets/editStyle/dpad_cover.png</file>
+    <file>../assets/editStyle/text.png</file>
+  </qresource>
+  <qresource prefix="bodyMods">
+    <file>../assets/bodyMods/base.png</file>
+    <file>../assets/bodyMods/text example.png</file>
+  </qresource>
+  <qresource prefix="SelectItem">
+    <file>../assets/SelectItem/edges.png</file>
+    <file>../assets/SelectItem/base.png</file>
+    <file>../assets/SelectItem/box shadow.png</file>
+    <file>../assets/SelectItem/remove_item.png</file>
+    <file>../assets/SelectItem/text_temp.png</file>
+  </qresource>
+  <qresource prefix="baseUi">
+    <file>../assets/base/arrows.png</file>
+    <file>../assets/base/text.png</file>
+    <file>../assets/base/bg.png</file>
+  </qresource>
+  <qresource prefix="Merchandise">
+    <file>../assets/Merchandise/base.png</file>
+    <file>../assets/Merchandise/text.png</file>
+  </qresource>
+</RCC>

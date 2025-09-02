@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>458</width>
+    <height>771</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">font: 63 8pt &quot;Futura PT Heavy&quot;;</string>
+  </property>
+  <widget class="QFrame" name="editor_cont">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>458</width>
+     <height>771</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::StyledPanel</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+   <widget class="QLabel" name="tab_bg">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>458</width>
+      <height>771</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgb(35, 252, 255);
+border-radius:10px;</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="res.qrc">:/bodyMods/assets/bodyMods/base.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="text_template">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>1000</x>
+      <y>0</y>
+      <width>458</width>
+      <height>771</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">.QLabel::disabled{
+opacity:0%;
+}</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="res.qrc">:/bodyMods/assets/bodyMods/text example.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QFrame" name="Selectable">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>431</width>
+      <height>521</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Raised</enum>
+    </property>
+    <widget class="QLabel" name="Gender">
+     <property name="geometry">
+      <rect>
+       <x>28</x>
+       <y>65</y>
+       <width>211</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: rgb(99, 202, 253);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Gender: Female</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="Skin">
+     <property name="geometry">
+      <rect>
+       <x>28</x>
+       <y>105</y>
+       <width>61</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: rgb(56, 85, 112);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Skin</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="Hair">
+     <property name="geometry">
+      <rect>
+       <x>27</x>
+       <y>145</y>
+       <width>61</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: rgb(56, 85, 112);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Hair</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="BodyShape">
+     <property name="geometry">
+      <rect>
+       <x>28</x>
+       <y>186</y>
+       <width>161</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: rgb(56, 85, 112);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Body Shape</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="FacialMods">
+     <property name="geometry">
+      <rect>
+       <x>28</x>
+       <y>225</y>
+       <width>261</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: rgb(56, 85, 112);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Facial Modifications</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="UpperTattoo">
+     <property name="geometry">
+      <rect>
+       <x>28</x>
+       <y>265</y>
+       <width>251</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: rgb(56, 85, 112);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Upper Body Tattoo</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="LowerTattoo">
+     <property name="geometry">
+      <rect>
+       <x>27</x>
+       <y>306</y>
+       <width>261</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: rgb(56, 85, 112);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Lower Body Tattoo</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QLabel" name="text_glow">
+    <property name="geometry">
+     <rect>
+      <x>-20</x>
+      <y>21</y>
+      <width>310</width>
+      <height>141</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="res.qrc">:/newPrefix/assets/text_glow.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <zorder>tab_bg</zorder>
+   <zorder>text_template</zorder>
+   <zorder>text_glow</zorder>
+   <zorder>Selectable</zorder>
+  </widget>
+ </widget>
+ <resources>
+  <include location="res.qrc"/>
+ </resources>
+ <connections/>
+</ui>

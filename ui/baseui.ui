@@ -1,0 +1,487 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>458</width>
+    <height>771</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">font: 63 8pt &quot;Futura PT Heavy&quot;;</string>
+  </property>
+  <widget class="QFrame" name="editor_cont">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>458</width>
+     <height>771</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::StyledPanel</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+   <widget class="QLabel" name="tab_bg">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>458</width>
+      <height>771</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgb(35, 252, 255);
+border-radius:10px;</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="res.qrc">:/baseUi/assets/base/bg.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="text_template">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>10000</x>
+      <y>0</y>
+      <width>458</width>
+      <height>771</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">.QLabel::disabled{
+opacity:0%;
+}</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="res.qrc">:/baseUi/assets/base/text.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QFrame" name="Selectable">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>431</width>
+      <height>521</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Raised</enum>
+    </property>
+    <widget class="QLabel" name="Merchandise">
+     <property name="geometry">
+      <rect>
+       <x>27</x>
+       <y>133</y>
+       <width>171</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: rgb(209, 233, 255);
+        font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Merchandise</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="BodyMods">
+     <property name="geometry">
+      <rect>
+       <x>26</x>
+       <y>81</y>
+       <width>151</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: rgb(56, 85, 112);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Body Mods</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="EditStyle">
+     <property name="geometry">
+      <rect>
+       <x>23</x>
+       <y>187</y>
+       <width>126</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: rgb(56, 85, 112);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Edit Style</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="Trucks">
+     <property name="geometry">
+      <rect>
+       <x>25</x>
+       <y>237</y>
+       <width>84</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: rgb(56, 85, 112);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Trucks</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="Wheels">
+     <property name="geometry">
+      <rect>
+       <x>26</x>
+       <y>335</y>
+       <width>101</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: rgb(56, 85, 112);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Wheels</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QProgressBar" name="trucks_progress_bar">
+    <property name="geometry">
+     <rect>
+      <x>27</x>
+      <y>303</y>
+      <width>251</width>
+      <height>14</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QProgressBar {
+    border: none;
+    border-radius: 0px;
+    background-color: transparent;  /* transparent background */
+    text-align: center;
+    height: 24px;  /* bar thickness */
+    color: transparent; /* hide percentage text */
+}
+
+QProgressBar::chunk {
+    background-color: #366a91;   /* highlighted color (filled) */
+    width: 19px;                 /* width of each segment */
+    margin: 3px;                 /* spacing between segments */
+}
+
+QProgressBar::add-page {
+    background-color: #FF0000;   /* inactive color (unfilled) */
+    width: 19px;
+    margin: 3px;
+}
+</string>
+    </property>
+    <property name="maximum">
+     <number>10</number>
+    </property>
+    <property name="value">
+     <number>6</number>
+    </property>
+    <property name="textVisible">
+     <bool>false</bool>
+    </property>
+   </widget>
+   <widget class="QProgressBar" name="wheels_progress_bar">
+    <property name="geometry">
+     <rect>
+      <x>26</x>
+      <y>400</y>
+      <width>251</width>
+      <height>14</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QProgressBar {
+    border: none;
+    border-radius: 0px;
+    background-color: transparent;  /* transparent background */
+    text-align: center;
+    height: 24px;  /* bar thickness */
+    color: transparent; /* hide percentage text */
+}
+
+QProgressBar::chunk {
+    background-color: #366a91;   /* highlighted color (filled) */
+    width: 19px;                 /* width of each segment */
+    margin: 3px;                 /* spacing between segments */
+}
+
+QProgressBar::add-page {
+    background-color: #FF0000;   /* inactive color (unfilled) */
+    width: 19px;
+    margin: 3px;
+}
+</string>
+    </property>
+    <property name="maximum">
+     <number>10</number>
+    </property>
+    <property name="value">
+     <number>4</number>
+    </property>
+    <property name="textVisible">
+     <bool>false</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="truck_settings">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>24</x>
+      <y>267</y>
+      <width>201</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: rgb(14, 69, 111);
+font-size:18pt;</string>
+    </property>
+    <property name="text">
+     <string>Loose</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="wheel_settings">
+    <property name="geometry">
+     <rect>
+      <x>25</x>
+      <y>365</y>
+      <width>201</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: rgb(14, 69, 111);
+font-size:18pt;</string>
+    </property>
+    <property name="text">
+     <string>Soft</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="text_glow">
+    <property name="geometry">
+     <rect>
+      <x>-20</x>
+      <y>90</y>
+      <width>261</width>
+      <height>141</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="res.qrc">:/newPrefix/assets/text_glow.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>190</x>
+      <y>600</y>
+      <width>47</width>
+      <height>13</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="description">
+    <property name="geometry">
+     <rect>
+      <x>26</x>
+      <y>543</y>
+      <width>401</width>
+      <height>161</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color:rgb(100, 148, 171);
+        font-size:17pt;</string>
+    </property>
+    <property name="text">
+     <string>Looser trucks allow sharper turns but wobble more at hiqh speeds. For the craziest downhill tighten those trucks!</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignRight|Qt::AlignTop|Qt::AlignTrailing</set>
+    </property>
+    <property name="wordWrap">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QFrame" name="trucks_arrows">
+    <property name="geometry">
+     <rect>
+      <x>-64</x>
+      <y>264</y>
+      <width>431</width>
+      <height>91</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Raised</enum>
+    </property>
+    <widget class="QLabel" name="left_arrow_texture">
+     <property name="geometry">
+      <rect>
+       <x>34</x>
+       <y>-5</y>
+       <width>91</width>
+       <height>101</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="res.qrc">:/newPrefix/assets/arrow left.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="right_arrow_texture">
+     <property name="geometry">
+      <rect>
+       <x>306</x>
+       <y>-5</y>
+       <width>91</width>
+       <height>101</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="res.qrc">:/newPrefix/assets/arrow right.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="wheel_arrows">
+    <property name="geometry">
+     <rect>
+      <x>-65</x>
+      <y>362</y>
+      <width>431</width>
+      <height>91</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Raised</enum>
+    </property>
+    <widget class="QLabel" name="left_arrow_texture_2">
+     <property name="geometry">
+      <rect>
+       <x>34</x>
+       <y>-5</y>
+       <width>91</width>
+       <height>101</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="res.qrc">:/newPrefix/assets/arrow left.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="right_arrow_texture_2">
+     <property name="geometry">
+      <rect>
+       <x>306</x>
+       <y>-5</y>
+       <width>91</width>
+       <height>101</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="res.qrc">:/newPrefix/assets/arrow right.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </widget>
+   <zorder>tab_bg</zorder>
+   <zorder>text_template</zorder>
+   <zorder>trucks_progress_bar</zorder>
+   <zorder>wheels_progress_bar</zorder>
+   <zorder>truck_settings</zorder>
+   <zorder>wheel_settings</zorder>
+   <zorder>text_glow</zorder>
+   <zorder>Selectable</zorder>
+   <zorder>label</zorder>
+   <zorder>description</zorder>
+   <zorder>trucks_arrows</zorder>
+   <zorder>wheel_arrows</zorder>
+  </widget>
+ </widget>
+ <resources>
+  <include location="res.qrc"/>
+ </resources>
+ <connections/>
+</ui>

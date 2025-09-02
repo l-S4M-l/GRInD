@@ -1,0 +1,800 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>458</width>
+    <height>771</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">font: 63 8pt &quot;Futura PT Heavy&quot;;</string>
+  </property>
+  <widget class="QFrame" name="editor_cont">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>458</width>
+     <height>771</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::StyledPanel</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+   <widget class="QLabel" name="tab_bg">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>458</width>
+      <height>771</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgb(35, 252, 255);
+border-radius:10px;</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="res.qrc">:/EditStyle/assets/editStyle/base.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="text_template">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>10000</x>
+      <y>0</y>
+      <width>458</width>
+      <height>771</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">.QLabel::disabled{
+opacity:0%;
+}</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="res.qrc">:/EditStyle/assets/editStyle/text.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QFrame" name="Selectable">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>431</width>
+      <height>521</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Raised</enum>
+    </property>
+    <widget class="QLabel" name="Gesture1">
+     <property name="geometry">
+      <rect>
+       <x>89</x>
+       <y>111</y>
+       <width>91</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"> color: rgb(56, 85, 112);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Dunno</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="Gesture2">
+     <property name="geometry">
+      <rect>
+       <x>89</x>
+       <y>158</y>
+       <width>201</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"> color: rgb(56, 85, 112);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Double Guns</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="Gesture3">
+     <property name="geometry">
+      <rect>
+       <x>89</x>
+       <y>205</y>
+       <width>81</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"> color: rgb(56, 85, 112);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Horns</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="Gesture4">
+     <property name="geometry">
+      <rect>
+       <x>88</x>
+       <y>251</y>
+       <width>91</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"> color: rgb(56, 85, 112);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Shaka</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="Stance">
+     <property name="geometry">
+      <rect>
+       <x>89</x>
+       <y>297</y>
+       <width>91</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"> color: rgb(56, 85, 112);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Stance</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="Style">
+     <property name="geometry">
+      <rect>
+       <x>88</x>
+       <y>369</y>
+       <width>71</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"> color: rgb(56, 85, 112);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Style</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="Posture">
+     <property name="geometry">
+      <rect>
+       <x>89</x>
+       <y>442</y>
+       <width>101</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"> color: rgb(56, 85, 112);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Posture</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QLabel" name="text_glow">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>70</y>
+      <width>310</width>
+      <height>141</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="res.qrc">:/newPrefix/assets/text_glow.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="Style_Settings">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>90</x>
+      <y>398</y>
+      <width>41</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: rgb(14, 69, 111);
+font-size:18pt;</string>
+    </property>
+    <property name="text">
+     <string>OG</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="Posture_Settings">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>90</x>
+      <y>471</y>
+      <width>201</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: rgb(14, 69, 111);
+font-size:18pt;</string>
+    </property>
+    <property name="text">
+     <string>Straight</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="Stance_Settings">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>90</x>
+      <y>326</y>
+      <width>201</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: rgb(14, 69, 111);
+font-size:18pt;</string>
+    </property>
+    <property name="text">
+     <string>Goofy</string>
+    </property>
+   </widget>
+   <widget class="QFrame" name="Gesture1_arrows">
+    <property name="geometry">
+     <rect>
+      <x>-7</x>
+      <y>92</y>
+      <width>441</width>
+      <height>91</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Raised</enum>
+    </property>
+    <widget class="QLabel" name="left_arrow_texture">
+     <property name="geometry">
+      <rect>
+       <x>34</x>
+       <y>-5</y>
+       <width>91</width>
+       <height>101</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="res.qrc">:/newPrefix/assets/arrow left.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="right_arrow_texture">
+     <property name="geometry">
+      <rect>
+       <x>152</x>
+       <y>-5</y>
+       <width>91</width>
+       <height>101</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="res.qrc">:/newPrefix/assets/arrow right.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="Gesture2_arrows">
+    <property name="geometry">
+     <rect>
+      <x>-7</x>
+      <y>138</y>
+      <width>431</width>
+      <height>91</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Raised</enum>
+    </property>
+    <widget class="QLabel" name="left_arrow_texture_2">
+     <property name="geometry">
+      <rect>
+       <x>34</x>
+       <y>-5</y>
+       <width>91</width>
+       <height>101</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="res.qrc">:/newPrefix/assets/arrow left.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="right_arrow_texture_2">
+     <property name="geometry">
+      <rect>
+       <x>240</x>
+       <y>-5</y>
+       <width>91</width>
+       <height>101</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="res.qrc">:/newPrefix/assets/arrow right.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="Gesture3_arrows">
+    <property name="geometry">
+     <rect>
+      <x>-6</x>
+      <y>187</y>
+      <width>431</width>
+      <height>91</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Raised</enum>
+    </property>
+    <widget class="QLabel" name="left_arrow_texture_3">
+     <property name="geometry">
+      <rect>
+       <x>34</x>
+       <y>-5</y>
+       <width>91</width>
+       <height>101</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="res.qrc">:/newPrefix/assets/arrow left.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="right_arrow_texture_3">
+     <property name="geometry">
+      <rect>
+       <x>142</x>
+       <y>-5</y>
+       <width>91</width>
+       <height>101</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="res.qrc">:/newPrefix/assets/arrow right.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="Gesture4_arrows">
+    <property name="geometry">
+     <rect>
+      <x>-5</x>
+      <y>232</y>
+      <width>431</width>
+      <height>91</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Raised</enum>
+    </property>
+    <widget class="QLabel" name="left_arrow_texture_5">
+     <property name="geometry">
+      <rect>
+       <x>34</x>
+       <y>-5</y>
+       <width>91</width>
+       <height>101</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="res.qrc">:/newPrefix/assets/arrow left.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="right_arrow_texture_5">
+     <property name="geometry">
+      <rect>
+       <x>147</x>
+       <y>-5</y>
+       <width>91</width>
+       <height>101</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="res.qrc">:/newPrefix/assets/arrow right.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="Stance_arrows">
+    <property name="geometry">
+     <rect>
+      <x>-1</x>
+      <y>306</y>
+      <width>201</width>
+      <height>91</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Raised</enum>
+    </property>
+    <widget class="QLabel" name="left_arrow_texture_7">
+     <property name="geometry">
+      <rect>
+       <x>44</x>
+       <y>11</y>
+       <width>71</width>
+       <height>71</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="res.qrc">:/newPrefix/assets/arrow left.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="right_arrow_texture_7">
+     <property name="geometry">
+      <rect>
+       <x>140</x>
+       <y>11</y>
+       <width>71</width>
+       <height>71</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="res.qrc">:/newPrefix/assets/arrow right.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="Style_arrows">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>378</y>
+      <width>181</width>
+      <height>91</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Raised</enum>
+    </property>
+    <widget class="QLabel" name="left_arrow_texture_8">
+     <property name="geometry">
+      <rect>
+       <x>44</x>
+       <y>11</y>
+       <width>71</width>
+       <height>71</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="res.qrc">:/newPrefix/assets/arrow left.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="right_arrow_texture_8">
+     <property name="geometry">
+      <rect>
+       <x>102</x>
+       <y>11</y>
+       <width>71</width>
+       <height>71</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="res.qrc">:/newPrefix/assets/arrow right.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="Posture_arrows">
+    <property name="geometry">
+     <rect>
+      <x>-3</x>
+      <y>452</y>
+      <width>251</width>
+      <height>91</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Raised</enum>
+    </property>
+    <widget class="QLabel" name="left_arrow_texture_10">
+     <property name="geometry">
+      <rect>
+       <x>44</x>
+       <y>11</y>
+       <width>71</width>
+       <height>71</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="res.qrc">:/newPrefix/assets/arrow left.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="right_arrow_texture_10">
+     <property name="geometry">
+      <rect>
+       <x>158</x>
+       <y>11</y>
+       <width>71</width>
+       <height>71</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="res.qrc">:/newPrefix/assets/arrow right.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QLabel" name="description">
+    <property name="geometry">
+     <rect>
+      <x>25</x>
+      <y>543</y>
+      <width>401</width>
+      <height>161</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color:rgb(100, 148, 171);
+        font-size:17pt;</string>
+    </property>
+    <property name="text">
+     <string>Looser trucks allow sharper turns but wobble more at hiqh speeds. For the craziest downhill tighten those trucks!</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignRight|Qt::AlignTop|Qt::AlignTrailing</set>
+    </property>
+    <property name="wordWrap">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="Gesture1_arrow_cover">
+    <property name="geometry">
+     <rect>
+      <x>18</x>
+      <y>120</y>
+      <width>38</width>
+      <height>39</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="res.qrc">:/EditStyle/assets/editStyle/dpad_cover.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="Gesture2_arrow_cover">
+    <property name="geometry">
+     <rect>
+      <x>18</x>
+      <y>167</y>
+      <width>38</width>
+      <height>39</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="res.qrc">:/EditStyle/assets/editStyle/dpad_cover.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="Gesture3_arrow_cover">
+    <property name="geometry">
+     <rect>
+      <x>18</x>
+      <y>213</y>
+      <width>38</width>
+      <height>39</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="res.qrc">:/EditStyle/assets/editStyle/dpad_cover.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="Gesture4_arrow_cover">
+    <property name="geometry">
+     <rect>
+      <x>17</x>
+      <y>259</y>
+      <width>38</width>
+      <height>39</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="res.qrc">:/EditStyle/assets/editStyle/dpad_cover.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <zorder>tab_bg</zorder>
+   <zorder>text_template</zorder>
+   <zorder>text_glow</zorder>
+   <zorder>Selectable</zorder>
+   <zorder>Style_Settings</zorder>
+   <zorder>Posture_Settings</zorder>
+   <zorder>Stance_Settings</zorder>
+   <zorder>Gesture1_arrows</zorder>
+   <zorder>Gesture2_arrows</zorder>
+   <zorder>Gesture3_arrows</zorder>
+   <zorder>Gesture4_arrows</zorder>
+   <zorder>Stance_arrows</zorder>
+   <zorder>Style_arrows</zorder>
+   <zorder>Posture_arrows</zorder>
+   <zorder>description</zorder>
+   <zorder>Gesture1_arrow_cover</zorder>
+   <zorder>Gesture2_arrow_cover</zorder>
+   <zorder>Gesture3_arrow_cover</zorder>
+   <zorder>Gesture4_arrow_cover</zorder>
+  </widget>
+ </widget>
+ <resources>
+  <include location="res.qrc"/>
+ </resources>
+ <connections/>
+</ui>
