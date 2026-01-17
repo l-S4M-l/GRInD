@@ -1,0 +1,704 @@
+{
+    "recipe_name": "cas_db",
+    "gender": "male",
+    "recipe_type": "createacharacter",
+    "only_load_model_textures": false,
+    "asset_list": [
+        {
+            "asset_folder_name": "Arm",
+            "assets": [
+                {
+                    "AssetID": "af71f8ae8ef28d10",
+                    "Models": [
+                        {
+                            "ArenaID": "b00d7ceaa2cb1b8b",
+                            "ModelName": "0x00000DCE03E38811.psg",
+                            "MaterialID": "0000557b03e38817",
+                            "textures": [
+                                {
+                                    "texture_channel": "blurmask",
+                                    "texture_file": "0x0000228F03E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "specular",
+                                    "texture_file": "0x0000216603E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "normal",
+                                    "texture_file": "0x0000229103E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "decal",
+                                    "texture_file": "0x2C7F3818002D0000.psg"
+                                },
+                                {
+                                    "texture_channel": "diffuse",
+                                    "texture_file": "0x0000228C03E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "decal2",
+                                    "texture_file": "0x2C7F3818000201DE.psg"
+                                }
+                            ]
+                        },
+                        {
+                            "ArenaID": "d1b961a8181c66a0",
+                            "ModelName": "0x00000DCF03E38811.psg",
+                            "MaterialID": "0000557b03e38817",
+                            "textures": [
+                                {
+                                    "texture_channel": "blurmask",
+                                    "texture_file": "0x0000228F03E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "specular",
+                                    "texture_file": "0x0000216603E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "normal",
+                                    "texture_file": "0x0000229103E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "decal",
+                                    "texture_file": "0x2C7F3818002D0000.psg"
+                                },
+                                {
+                                    "texture_channel": "diffuse",
+                                    "texture_file": "0x0000228C03E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "decal2",
+                                    "texture_file": "0x2C7F3818000201DE.psg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "asset_folder_name": "Feet",
+            "assets": [
+                {
+                    "AssetID": "85b73da337acc9ce",
+                    "Models": [
+                        {
+                            "ArenaID": "8435d230d628fc21",
+                            "ModelName": "0x2C7F381100170192.psg",
+                            "MaterialID": "2c7f381700171aa8",
+                            "textures": [
+                                {
+                                    "texture_channel": "normal",
+                                    "texture_file": "0x2C7F381800171957.psg"
+                                },
+                                {
+                                    "texture_channel": "diffuse",
+                                    "texture_file": "0x2C7F381800171958.psg"
+                                },
+                                {
+                                    "texture_channel": "decal2",
+                                    "texture_file": "0x2C7F3818001702F9.psg"
+                                }
+                            ]
+                        },
+                        {
+                            "ArenaID": "8435d230d628fc20",
+                            "ModelName": "0x2C7F381100170193.psg",
+                            "MaterialID": "2c7f381700171aa8",
+                            "textures": [
+                                {
+                                    "texture_channel": "normal",
+                                    "texture_file": "0x2C7F381800171957.psg"
+                                },
+                                {
+                                    "texture_channel": "diffuse",
+                                    "texture_file": "0x2C7F381800171958.psg"
+                                },
+                                {
+                                    "texture_channel": "decal2",
+                                    "texture_file": "0x2C7F3818001702F9.psg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "asset_folder_name": "Hair",
+            "assets": [
+                {
+                    "AssetID": "bab72a34fa64163b",
+                    "Models": [
+                        {
+                            "ArenaID": "cf9fd166506ed9b7",
+                            "ModelName": "0x00000DE203E38811.psg",
+                            "MaterialID": "00000c4c03e38817",
+                            "textures": [
+                                {
+                                    "texture_channel": "alpha",
+                                    "texture_file": "0x00000B8E03E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "normal",
+                                    "texture_file": "0x00000B8D03E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "diffuse",
+                                    "texture_file": "0x00000B8C03E38818.psg"
+                                }
+                            ]
+                        },
+                        {
+                            "ArenaID": "9b4d6ba733dcee6e",
+                            "ModelName": "0x00000DE303E38811.psg",
+                            "MaterialID": "00000c4c03e38817",
+                            "textures": [
+                                {
+                                    "texture_channel": "alpha",
+                                    "texture_file": "0x00000B8E03E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "normal",
+                                    "texture_file": "0x00000B8D03E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "diffuse",
+                                    "texture_file": "0x00000B8C03E38818.psg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "asset_folder_name": "Organ",
+            "assets": [
+                {
+                    "AssetID": "b278a4bfb3d6c4bc",
+                    "Models": [
+                        {
+                            "ArenaID": "b248ee9743b353d4",
+                            "ModelName": "0x00000E1A03E38811.psg",
+                            "MaterialID": "00000c6203e38817",
+                            "textures": [
+                                {
+                                    "texture_channel": "normal",
+                                    "texture_file": "0x00000BB903E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "environment",
+                                    "texture_file": "0x000000AE03E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "diffuse",
+                                    "texture_file": "0x00000BB803E38818.psg"
+                                }
+                            ]
+                        },
+                        {
+                            "ArenaID": "967dd98bf69f281f",
+                            "ModelName": "0x00000E1B03E38811.psg",
+                            "MaterialID": "00000c6203e38817",
+                            "textures": [
+                                {
+                                    "texture_channel": "normal",
+                                    "texture_file": "0x00000BB903E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "environment",
+                                    "texture_file": "0x000000AE03E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "diffuse",
+                                    "texture_file": "0x00000BB803E38818.psg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "asset_folder_name": "OuterTorso",
+            "assets": [
+                {
+                    "AssetID": "a3a732c5dd7e7e2c",
+                    "Models": [
+                        {
+                            "ArenaID": "e9317c9a61e316dd",
+                            "ModelName": "0x00000EC603E38811.psg",
+                            "MaterialID": "0000129b03e38817",
+                            "textures": [
+                                {
+                                    "texture_channel": "normal",
+                                    "texture_file": "0x00000FA103E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "diffuse",
+                                    "texture_file": "0x00000FA203E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "decal2",
+                                    "texture_file": "0x00000BC103E38818.psg"
+                                }
+                            ]
+                        },
+                        {
+                            "ArenaID": "e44b4f1f38d703ec",
+                            "ModelName": "0x00000EC703E38811.psg",
+                            "MaterialID": "0000129b03e38817",
+                            "textures": [
+                                {
+                                    "texture_channel": "normal",
+                                    "texture_file": "0x00000FA103E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "diffuse",
+                                    "texture_file": "0x00000FA203E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "decal2",
+                                    "texture_file": "0x00000BC103E38818.psg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "asset_folder_name": "Pants",
+            "assets": [
+                {
+                    "AssetID": "d92b14a037b78985",
+                    "Models": [
+                        {
+                            "ArenaID": "86947c3d00e4326b",
+                            "ModelName": "0x2C7F381100170177.psg",
+                            "MaterialID": "2c7f3817001719cd",
+                            "textures": [
+                                {
+                                    "texture_channel": "normal",
+                                    "texture_file": "0x2C7F3818001718AA.psg"
+                                },
+                                {
+                                    "texture_channel": "diffuse",
+                                    "texture_file": "0x2C7F3818001718A9.psg"
+                                },
+                                {
+                                    "texture_channel": "decal2",
+                                    "texture_file": "0x2C7F3818001702F9.psg"
+                                }
+                            ]
+                        },
+                        {
+                            "ArenaID": "86947c3d00e43264",
+                            "ModelName": "0x2C7F381100170178.psg",
+                            "MaterialID": "2c7f3817001719cd",
+                            "textures": [
+                                {
+                                    "texture_channel": "normal",
+                                    "texture_file": "0x2C7F3818001718AA.psg"
+                                },
+                                {
+                                    "texture_channel": "diffuse",
+                                    "texture_file": "0x2C7F3818001718A9.psg"
+                                },
+                                {
+                                    "texture_channel": "decal2",
+                                    "texture_file": "0x2C7F3818001702F9.psg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "asset_folder_name": "Rostral",
+            "assets": [
+                {
+                    "AssetID": "9461df2eb3d482dc",
+                    "Models": [
+                        {
+                            "ArenaID": "99fd3f0b428a0ed1",
+                            "ModelName": "0x00000EE803E38811.psg",
+                            "MaterialID": "2c7f3817001715dc",
+                            "textures": [
+                                {
+                                    "texture_channel": "blurmask",
+                                    "texture_file": "0x00001E8403E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "specular",
+                                    "texture_file": "0x2C7F381800171EBF.psg"
+                                },
+                                {
+                                    "texture_channel": "normal",
+                                    "texture_file": "0x2C7F381800171EC3.psg"
+                                },
+                                {
+                                    "texture_channel": "decal",
+                                    "texture_file": "0x2C7F3818001702F8.psg"
+                                },
+                                {
+                                    "texture_channel": "diffuse",
+                                    "texture_file": "0x2C7F3818001714EE.psg"
+                                }
+                            ]
+                        },
+                        {
+                            "ArenaID": "d009e2ecab1bca60",
+                            "ModelName": "0x00000EE903E38811.psg",
+                            "MaterialID": "2c7f3817001715dc",
+                            "textures": [
+                                {
+                                    "texture_channel": "blurmask",
+                                    "texture_file": "0x00001E8403E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "specular",
+                                    "texture_file": "0x2C7F381800171EBF.psg"
+                                },
+                                {
+                                    "texture_channel": "normal",
+                                    "texture_file": "0x2C7F381800171EC3.psg"
+                                },
+                                {
+                                    "texture_channel": "decal",
+                                    "texture_file": "0x2C7F3818001702F8.psg"
+                                },
+                                {
+                                    "texture_channel": "diffuse",
+                                    "texture_file": "0x2C7F3818001714EE.psg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "asset_folder_name": "SkateBoard",
+            "assets": [
+                {
+                    "AssetID": "a841a65d5c4dd593",
+                    "Models": [
+                        {
+                            "ArenaID": "b593dc0feab56475",
+                            "ModelName": "0x0000157803E38811.psg",
+                            "MaterialID": "000044e603e38817",
+                            "textures": [
+                                {
+                                    "texture_channel": "normal",
+                                    "texture_file": "0x0000128503E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "decal",
+                                    "texture_file": "0x00000F9603E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "diffuse",
+                                    "texture_file": "0x0000136403E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "decal2",
+                                    "texture_file": "0x0000135C03E38818.psg"
+                                }
+                            ]
+                        },
+                        {
+                            "ArenaID": "98009e1d35783be4",
+                            "ModelName": "0x0000157903E38811.psg",
+                            "MaterialID": "000044e603e38817",
+                            "textures": [
+                                {
+                                    "texture_channel": "normal",
+                                    "texture_file": "0x0000128503E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "decal",
+                                    "texture_file": "0x00000F9603E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "diffuse",
+                                    "texture_file": "0x0000136403E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "decal2",
+                                    "texture_file": "0x0000135C03E38818.psg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "asset_folder_name": "SkateTruck",
+            "assets": [
+                {
+                    "AssetID": "c6f01c93097b7fb5",
+                    "Models": [
+                        {
+                            "ArenaID": "dfecb509271926a2",
+                            "ModelName": "0x0000157A03E38811.psg",
+                            "MaterialID": "000048e603e38817",
+                            "textures": [
+                                {
+                                    "texture_channel": "normal",
+                                    "texture_file": "0x0000137203E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "diffuse",
+                                    "texture_file": "0x000013A703E38818.psg"
+                                }
+                            ]
+                        },
+                        {
+                            "ArenaID": "88391098cbc316f1",
+                            "ModelName": "0x0000157B03E38811.psg",
+                            "MaterialID": "000048e603e38817",
+                            "textures": [
+                                {
+                                    "texture_channel": "normal",
+                                    "texture_file": "0x0000137203E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "diffuse",
+                                    "texture_file": "0x000013A703E38818.psg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "asset_folder_name": "SkateWheel",
+            "assets": [
+                {
+                    "AssetID": "87d0fa0ea0366b23",
+                    "Models": [
+                        {
+                            "ArenaID": "c114bcf0f996c74e",
+                            "ModelName": "0x0000157C03E38811.psg",
+                            "MaterialID": "00004acc03e38817",
+                            "textures": [
+                                {
+                                    "texture_channel": "normal",
+                                    "texture_file": "0x0000128303E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "diffuse",
+                                    "texture_file": "0x000015B703E38818.psg"
+                                }
+                            ]
+                        },
+                        {
+                            "ArenaID": "ea8500ad6cdc5ed9",
+                            "ModelName": "0x0000157D03E38811.psg",
+                            "MaterialID": "00004acc03e38817",
+                            "textures": [
+                                {
+                                    "texture_channel": "normal",
+                                    "texture_file": "0x0000128303E38818.psg"
+                                },
+                                {
+                                    "texture_channel": "diffuse",
+                                    "texture_file": "0x000015B703E38818.psg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "graphic_blocks": [
+        {
+            "AssetID": "af71f8ae8ef28d10",
+            "MaterialID": "0000557b03e38817",
+            "URL": "tattoo_diffuse_8_tga_mat"
+        },
+        {
+            "AssetID": "01678c4862139059",
+            "MaterialID": "01678c4862139059",
+            "URL": "tattoo_diffuse_8_tga_mat"
+        }
+    ],
+    "rgb_blocks": [
+        {
+            "AssetID": "01678c4862139059",
+            "MaterialID": "01678c4862139059",
+            "RGB": [
+                0.699999988079071,
+                0.10000000149011612,
+                0.10000000149011612
+            ]
+        },
+        {
+            "AssetID": "bab72a34fa64163b",
+            "MaterialID": "00000c4c03e38817",
+            "RGB": [
+                0.019999999552965164,
+                0.009999999776482582,
+                0.009999999776482582
+            ]
+        },
+        {
+            "AssetID": "9461df2eb3d482dc",
+            "MaterialID": "2c7f3817001715dc",
+            "RGB": [
+                0.7200000286102295,
+                0.5699999928474426,
+                0.49000000953674316
+            ]
+        },
+        {
+            "AssetID": "af71f8ae8ef28d10",
+            "MaterialID": "0000557b03e38817",
+            "RGB": [
+                0.7200000286102295,
+                0.5699999928474426,
+                0.49000000953674316
+            ]
+        },
+        {
+            "AssetID": "01678c4862139059",
+            "MaterialID": "01678c4862139059",
+            "RGB": [
+                0.7200000286102295,
+                0.5699999928474426,
+                0.49000000953674316
+            ]
+        },
+        {
+            "AssetID": "ae9ed937cdae2b01",
+            "MaterialID": "00001e2a03e38817",
+            "RGB": [
+                0.7200000286102295,
+                0.5699999928474426,
+                0.49000000953674316
+            ]
+        },
+        {
+            "AssetID": "01678c4862139059",
+            "MaterialID": "01678c4862139059",
+            "RGB": [
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "AssetID": "01678c4862139059",
+            "MaterialID": "01678c4862139059",
+            "RGB": [
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "AssetID": "01678c4862139059",
+            "MaterialID": "01678c4862139059",
+            "RGB": [
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "AssetID": "01678c4862139059",
+            "MaterialID": "01678c4862139059",
+            "RGB": [
+                0.699999988079071,
+                0.10000000149011612,
+                0.10000000149011612
+            ]
+        },
+        {
+            "AssetID": "01678c4862139059",
+            "MaterialID": "01678c4862139059",
+            "RGB": [
+                0.699999988079071,
+                0.10000000149011612,
+                0.10000000149011612
+            ]
+        },
+        {
+            "AssetID": "01678c4862139059",
+            "MaterialID": "01678c4862139059",
+            "RGB": [
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "AssetID": "01678c4862139059",
+            "MaterialID": "01678c4862139059",
+            "RGB": [
+                0.699999988079071,
+                0.10000000149011612,
+                0.10000000149011612
+            ]
+        }
+    ],
+    "body_mods": {
+        "skinniness": 0.0,
+        "fatness": 0.0,
+        "brow_rotation": 0.25,
+        "brow_height": 0.25,
+        "brow_profile": 0.25,
+        "nose_curve": 0.25,
+        "nose_width": 0.25,
+        "nose_length": 0.25,
+        "nose_height": 0.25,
+        "mouth_width": 0.25,
+        "mouth_smile": 0.25,
+        "mouth_fullness": 0.25,
+        "UKNOWN_BLOCK": 0.25,
+        "chin_length": 0.25,
+        "jaw_definition": 0.25,
+        "jaw_roundness": 0.25,
+        "eye_width": 0.25,
+        "eye_height": 0.25,
+        "eye_rotation": 0.25
+    },
+    "graphic_vectors": {
+        "shirt": {
+            "rotation": 0.0,
+            "scale": 1.0,
+            "x": -1.0,
+            "y": -1.0
+        },
+        "upper": {
+            "rotation": 0.0,
+            "scale": 1.0,
+            "x": -1.0,
+            "y": -1.0
+        },
+        "lower": {
+            "rotation": 0.0,
+            "scale": 1.0,
+            "x": -1.0,
+            "y": -1.0
+        },
+        "board": {
+            "rotation": 0.0,
+            "scale": 1.0,
+            "x": -1.0,
+            "y": -1.0
+        },
+        "hat": {
+            "rotation": 0.0,
+            "scale": 1.0,
+            "x": -1.0,
+            "y": -1.0
+        }
+    }
+}

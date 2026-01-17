@@ -60,7 +60,7 @@ class ControllerThread(QtCore.QThread):
             }
 
             self.changed_state.emit(new_state)
-            self.msleep(33)
+            self.msleep(3)
 
     def stop(self):
         self._running = False
@@ -74,7 +74,7 @@ if __name__ == "__main__":
     app = QtWidgets.QApplication(sys.argv)
 
     thread = ControllerThread()
-    thread.changed_state.connect(lambda b: print("Pressed:", b))
+    thread.changed_state.connect(lambda b: print("Pressed:", b["stick_values"]))
     thread.start()
 
     app.aboutToQuit.connect(thread.stop)

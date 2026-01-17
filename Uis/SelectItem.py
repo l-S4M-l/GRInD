@@ -31,7 +31,7 @@ class Ui_Form(object):
         self.tab_bg.setObjectName("tab_bg")
         self.text_template = QtWidgets.QLabel(self.editor_cont)
         self.text_template.setEnabled(True)
-        self.text_template.setGeometry(QtCore.QRect(0, 0, 458, 771))
+        self.text_template.setGeometry(QtCore.QRect(1000, 0, 458, 771))
         self.text_template.setStyleSheet(".QLabel::disabled{\n"
 "opacity:0%;\n"
 "}")
@@ -263,6 +263,20 @@ class Ui_Form(object):
         self.frameedge__2_2.setPixmap(QtGui.QPixmap(":/SelectItem/assets/SelectItem/remove_item.png"))
         self.frameedge__2_2.setScaledContents(True)
         self.frameedge__2_2.setObjectName("frameedge__2_2")
+        self.name = QtWidgets.QLabel(self.editor_cont)
+        self.name.setGeometry(QtCore.QRect(138, 505, 291, 71))
+        self.name.setStyleSheet("color:rgb(100, 148, 171);        \n"
+"font-size:18pt;")
+        self.name.setAlignment(QtCore.Qt.AlignRight|QtCore.Qt.AlignTop|QtCore.Qt.AlignTrailing)
+        self.name.setObjectName("name")
+        self.title_bar = QtWidgets.QLabel(self.editor_cont)
+        self.title_bar.setGeometry(QtCore.QRect(11, 2, 451, 91))
+        self.title_bar.setStyleSheet("        \n"
+"color: rgb(208, 192, 157);\n"
+"font: 75 8pt \"CCLetterhackSansW03-Bold\";\n"
+"font-size:35pt;")
+        self.title_bar.setAlignment(QtCore.Qt.AlignLeading|QtCore.Qt.AlignLeft|QtCore.Qt.AlignTop)
+        self.title_bar.setObjectName("title_bar")
 
         self.retranslateUi(Form)
         QtCore.QMetaObject.connectSlotsByName(Form)
@@ -270,6 +284,8 @@ class Ui_Form(object):
     def retranslateUi(self, Form):
         _translate = QtCore.QCoreApplication.translate
         Form.setWindowTitle(_translate("Form", "Form"))
+        self.name.setText(_translate("Form", "Remove Item"))
+        self.title_bar.setText(_translate("Form", "Shoes"))
 
 
 if __name__ == "__main__":

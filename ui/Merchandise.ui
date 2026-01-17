@@ -60,7 +60,7 @@ border-radius:10px;</string>
     </property>
     <property name="geometry">
      <rect>
-      <x>10000</x>
+      <x>100000</x>
       <y>0</y>
       <width>458</width>
       <height>771</height>
@@ -84,7 +84,7 @@ opacity:0%;
    <widget class="QFrame" name="Selectable">
     <property name="geometry">
      <rect>
-      <x>0</x>
+      <x>10000</x>
       <y>0</y>
       <width>431</width>
       <height>521</height>
@@ -303,10 +303,186 @@ font-size:22pt;</string>
      <bool>true</bool>
     </property>
    </widget>
+   <widget class="QFrame" name="Selectable_Accessories">
+    <property name="geometry">
+     <rect>
+      <x>10000</x>
+      <y>0</y>
+      <width>431</width>
+      <height>521</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Raised</enum>
+    </property>
+    <widget class="QLabel" name="Glasses">
+     <property name="geometry">
+      <rect>
+       <x>28</x>
+       <y>65</y>
+       <width>104</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"> color: rgb(56, 85, 112);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Glasses</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="Wrist">
+     <property name="geometry">
+      <rect>
+       <x>29</x>
+       <y>105</y>
+       <width>73</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"> color: rgb(56, 85, 112);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Wrist</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="Necklaces">
+     <property name="geometry">
+      <rect>
+       <x>29</x>
+       <y>146</y>
+       <width>136</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"> color: rgb(56, 85, 112);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Necklaces</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="Rings">
+     <property name="geometry">
+      <rect>
+       <x>28</x>
+       <y>186</y>
+       <width>77</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"> color: rgb(56, 85, 112);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Rings</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="Selectable_Skateboards">
+    <property name="geometry">
+     <rect>
+      <x>1000</x>
+      <y>0</y>
+      <width>431</width>
+      <height>521</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Raised</enum>
+    </property>
+    <widget class="QLabel" name="Decks">
+     <property name="geometry">
+      <rect>
+       <x>28</x>
+       <y>65</y>
+       <width>77</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"> color: rgb(56, 85, 112);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Decks</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="Trucks">
+     <property name="geometry">
+      <rect>
+       <x>29</x>
+       <y>105</y>
+       <width>81</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"> color: rgb(56, 85, 112);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Trucks</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="Wheels">
+     <property name="geometry">
+      <rect>
+       <x>29</x>
+       <y>146</y>
+       <width>101</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"> color: rgb(56, 85, 112);
+font-size:22pt;</string>
+     </property>
+     <property name="text">
+      <string>Wheels</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QLabel" name="title_bar">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>4</y>
+      <width>451</width>
+      <height>91</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">        
+color: rgb(208, 192, 157);
+font: 75 8pt &quot;CCLetterhackSansW03-Bold&quot;;
+font-size:35pt;</string>
+    </property>
+    <property name="text">
+     <string>Merchandise</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+    </property>
+   </widget>
    <zorder>tab_bg</zorder>
    <zorder>text_template</zorder>
    <zorder>text_glow</zorder>
    <zorder>Selectable</zorder>
+   <zorder>Selectable_Accessories</zorder>
+   <zorder>Selectable_Skateboards</zorder>
+   <zorder>title_bar</zorder>
   </widget>
  </widget>
  <resources>

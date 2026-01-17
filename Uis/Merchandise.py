@@ -31,7 +31,7 @@ class Ui_Form(object):
         self.tab_bg.setObjectName("tab_bg")
         self.text_template = QtWidgets.QLabel(self.editor_cont)
         self.text_template.setEnabled(True)
-        self.text_template.setGeometry(QtCore.QRect(10000, 0, 458, 771))
+        self.text_template.setGeometry(QtCore.QRect(100000, 0, 458, 771))
         self.text_template.setStyleSheet(".QLabel::disabled{\n"
 "opacity:0%;\n"
 "}")
@@ -40,7 +40,7 @@ class Ui_Form(object):
         self.text_template.setScaledContents(True)
         self.text_template.setObjectName("text_template")
         self.Selectable = QtWidgets.QFrame(self.editor_cont)
-        self.Selectable.setGeometry(QtCore.QRect(0, 0, 431, 521))
+        self.Selectable.setGeometry(QtCore.QRect(10000, 0, 431, 521))
         self.Selectable.setFrameShape(QtWidgets.QFrame.StyledPanel)
         self.Selectable.setFrameShadow(QtWidgets.QFrame.Raised)
         self.Selectable.setObjectName("Selectable")
@@ -105,10 +105,66 @@ class Ui_Form(object):
         self.text_glow.setPixmap(QtGui.QPixmap(":/newPrefix/assets/text_glow.png"))
         self.text_glow.setScaledContents(True)
         self.text_glow.setObjectName("text_glow")
+        self.Selectable_Accessories = QtWidgets.QFrame(self.editor_cont)
+        self.Selectable_Accessories.setGeometry(QtCore.QRect(10000, 0, 431, 521))
+        self.Selectable_Accessories.setFrameShape(QtWidgets.QFrame.StyledPanel)
+        self.Selectable_Accessories.setFrameShadow(QtWidgets.QFrame.Raised)
+        self.Selectable_Accessories.setObjectName("Selectable_Accessories")
+        self.Glasses = QtWidgets.QLabel(self.Selectable_Accessories)
+        self.Glasses.setGeometry(QtCore.QRect(28, 65, 104, 51))
+        self.Glasses.setStyleSheet(" color: rgb(56, 85, 112);\n"
+"font-size:22pt;")
+        self.Glasses.setObjectName("Glasses")
+        self.Wrist = QtWidgets.QLabel(self.Selectable_Accessories)
+        self.Wrist.setGeometry(QtCore.QRect(29, 105, 73, 51))
+        self.Wrist.setStyleSheet(" color: rgb(56, 85, 112);\n"
+"font-size:22pt;")
+        self.Wrist.setObjectName("Wrist")
+        self.Necklaces = QtWidgets.QLabel(self.Selectable_Accessories)
+        self.Necklaces.setGeometry(QtCore.QRect(29, 146, 136, 51))
+        self.Necklaces.setStyleSheet(" color: rgb(56, 85, 112);\n"
+"font-size:22pt;")
+        self.Necklaces.setObjectName("Necklaces")
+        self.Rings = QtWidgets.QLabel(self.Selectable_Accessories)
+        self.Rings.setGeometry(QtCore.QRect(28, 186, 77, 51))
+        self.Rings.setStyleSheet(" color: rgb(56, 85, 112);\n"
+"font-size:22pt;")
+        self.Rings.setObjectName("Rings")
+        self.Selectable_Skateboards = QtWidgets.QFrame(self.editor_cont)
+        self.Selectable_Skateboards.setGeometry(QtCore.QRect(1000, 0, 431, 521))
+        self.Selectable_Skateboards.setFrameShape(QtWidgets.QFrame.StyledPanel)
+        self.Selectable_Skateboards.setFrameShadow(QtWidgets.QFrame.Raised)
+        self.Selectable_Skateboards.setObjectName("Selectable_Skateboards")
+        self.Decks = QtWidgets.QLabel(self.Selectable_Skateboards)
+        self.Decks.setGeometry(QtCore.QRect(28, 65, 77, 51))
+        self.Decks.setStyleSheet(" color: rgb(56, 85, 112);\n"
+"font-size:22pt;")
+        self.Decks.setObjectName("Decks")
+        self.Trucks = QtWidgets.QLabel(self.Selectable_Skateboards)
+        self.Trucks.setGeometry(QtCore.QRect(29, 105, 81, 51))
+        self.Trucks.setStyleSheet(" color: rgb(56, 85, 112);\n"
+"font-size:22pt;")
+        self.Trucks.setObjectName("Trucks")
+        self.Wheels = QtWidgets.QLabel(self.Selectable_Skateboards)
+        self.Wheels.setGeometry(QtCore.QRect(29, 146, 101, 51))
+        self.Wheels.setStyleSheet(" color: rgb(56, 85, 112);\n"
+"font-size:22pt;")
+        self.Wheels.setObjectName("Wheels")
+        self.title_bar = QtWidgets.QLabel(self.editor_cont)
+        self.title_bar.setGeometry(QtCore.QRect(10, 4, 451, 91))
+        self.title_bar.setStyleSheet("        \n"
+"color: rgb(208, 192, 157);\n"
+"font: 75 8pt \"CCLetterhackSansW03-Bold\";\n"
+"font-size:35pt;")
+        self.title_bar.setAlignment(QtCore.Qt.AlignLeading|QtCore.Qt.AlignLeft|QtCore.Qt.AlignTop)
+        self.title_bar.setObjectName("title_bar")
         self.tab_bg.raise_()
         self.text_template.raise_()
         self.text_glow.raise_()
         self.Selectable.raise_()
+        self.Selectable_Accessories.raise_()
+        self.Selectable_Skateboards.raise_()
+        self.title_bar.raise_()
 
         self.retranslateUi(Form)
         QtCore.QMetaObject.connectSlotsByName(Form)
@@ -127,6 +183,14 @@ class Ui_Form(object):
         self.Socks.setText(_translate("Form", "Socks"))
         self.Accessories.setText(_translate("Form", "Accessories"))
         self.Skateboards.setText(_translate("Form", "Skateboards"))
+        self.Glasses.setText(_translate("Form", "Glasses"))
+        self.Wrist.setText(_translate("Form", "Wrist"))
+        self.Necklaces.setText(_translate("Form", "Necklaces"))
+        self.Rings.setText(_translate("Form", "Rings"))
+        self.Decks.setText(_translate("Form", "Decks"))
+        self.Trucks.setText(_translate("Form", "Trucks"))
+        self.Wheels.setText(_translate("Form", "Wheels"))
+        self.title_bar.setText(_translate("Form", "Merchandise"))
 
 
 if __name__ == "__main__":

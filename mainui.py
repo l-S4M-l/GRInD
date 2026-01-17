@@ -56,6 +56,11 @@ class Ui_Form(object):
         self.editor_cont.setFrameShape(QtWidgets.QFrame.StyledPanel)
         self.editor_cont.setFrameShadow(QtWidgets.QFrame.Raised)
         self.editor_cont.setObjectName("editor_cont")
+        self.Model_frame = QtWidgets.QFrame(Form)
+        self.Model_frame.setGeometry(QtCore.QRect(600, 70, 981, 861))
+        self.Model_frame.setFrameShape(QtWidgets.QFrame.StyledPanel)
+        self.Model_frame.setFrameShadow(QtWidgets.QFrame.Raised)
+        self.Model_frame.setObjectName("Model_frame")
 
         self.retranslateUi(Form)
         QtCore.QMetaObject.connectSlotsByName(Form)

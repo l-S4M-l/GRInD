@@ -16,7 +16,7 @@ powershell -Command "(Get-Content %OUT_FILE%) | Where-Object {$_ -notmatch 'impo
 
 
 set UI_FILE=main.ui
-set OUT_FILE=..\Uis\main.py
+set OUT_FILE=..\mainui.py
 
 pyuic5 %UI_FILE% -x -o %OUT_FILE%
 powershell -Command "(Get-Content %OUT_FILE%) | Where-Object {$_ -notmatch 'import res_rc'} | Set-Content %OUT_FILE%"

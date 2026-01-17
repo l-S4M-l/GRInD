@@ -60,7 +60,7 @@ border-radius:10px;</string>
     </property>
     <property name="geometry">
      <rect>
-      <x>100000</x>
+      <x>1000</x>
       <y>0</y>
       <width>458</width>
       <height>771</height>
@@ -804,10 +804,33 @@ font-size:18pt;</string>
      <set>Qt::AlignRight|Qt::AlignTop|Qt::AlignTrailing</set>
     </property>
    </widget>
+   <widget class="QLabel" name="title_bar">
+    <property name="geometry">
+     <rect>
+      <x>11</x>
+      <y>2</y>
+      <width>451</width>
+      <height>91</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">        
+color: rgb(208, 192, 157);
+font: 75 8pt &quot;CCLetterhackSansW03-Bold&quot;;
+font-size:35pt;</string>
+    </property>
+    <property name="text">
+     <string>Shoes</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+    </property>
+   </widget>
   </widget>
  </widget>
  <resources>
   <include location="res.qrc"/>
+  <include location="C:/Users/manni/.designer/backup/res.qrc"/>
  </resources>
  <connections/>
 </ui>
